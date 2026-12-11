@@ -1,0 +1,7 @@
+# atlas-works-13 local ignores (522e15)
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+*.log
+.env.local
